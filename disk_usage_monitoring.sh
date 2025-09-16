@@ -3,7 +3,7 @@
 # Define variables
 THRESHOLD=80 # Percentage threshold for disk usage
 PARTITION="/" # The partition to monitor (root partition in this case)
-EMAIL="rizalihwan94@gmail.com" # Email address for alerts
+EMAIL="your_email@gmail.com" # Email address for alerts
 
 # Get current disk usage
 USAGE=$(df -h "$PARTITION" | grep "$PARTITION" | awk '{print $5}' | sed 's/%//g')
